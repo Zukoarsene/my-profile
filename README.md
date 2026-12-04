@@ -11,6 +11,6 @@ I am a Cybersecurity student at The University Of Texas at San Antonio. My inter
 ![Open Source](https://img.shields.io/badge/Open%20Source-3DA639?logo=opensourceinitiative&logoColor=white)
 ## 🔗 Links
 [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/<your-handle>)
-[![LinkedIn][(https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/<your-handle>)](https://www.linkedin.com/in/john-rodrigo-ortiz-ab1226454/)
+[![LinkedIn](https://www.linkedin.com/in/john-rodrigo-ortiz-ab1226454/)
 
 Look Mom, I'm here. The very top of Arasaka Tower.
