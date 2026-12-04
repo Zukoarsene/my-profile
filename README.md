@@ -1,6 +1,6 @@
-## 👏 Hi, I'm *your name here*
+## 👏 Hi, I'm John R. Ortiz
 ##  About Me
-_Share some information about yourself, including your class, major, jobs, and extra-curriculars._
+I am a Cybersecurity student at The University Of Texas at San Antonio. My interests and hobbies are composing, arranging, playing the saxophone, gaming, and modding my car. I am currently enrolled in IS-1003, go to school full time and work as a server.
 ## ⚒️ Skills
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
